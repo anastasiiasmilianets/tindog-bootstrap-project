@@ -18,7 +18,7 @@ TinDog is a fun, fictional landing page for a dog-dating startup. This project s
 * **UI/UX Patterns**: Building standard landing page sections: Hero, Features, Testimonials, Pricing, and Footer.
 
 ## 🚀 Live Demo
-[View TinDog Project Live]()
+[View TinDog Project Live](https://anastasiiasmilianets.github.io/tindog-bootstrap-project/)
 
 ---
 *Trainee Web Developer | Transitioning from Law to Tech | Based in Rijeka, Croatia 🇭🇷*
